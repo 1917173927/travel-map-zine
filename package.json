@@ -1,0 +1,10 @@
+{
+  "name": "travel-map-zine",
+  "private": true,
+  "dependencies": {
+    "sharp": "0.35.6",
+    "ag-psd": "34.4.6",
+    "@mapbox/vector-tile": "3.0.0",
+    "pbf": "5.2.1"
+  }
+}

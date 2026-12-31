@@ -1,0 +1,8 @@
+node_modules/
+**/tiles/
+*.png
+*.jpg
+*.jpeg
+*.psd
+*.zip
+.env

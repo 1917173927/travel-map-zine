@@ -1,0 +1,4 @@
+interface:
+  display_name: "旅行摄影 · 嵌入式地图"
+  short_description: "将真实地理线稿融入旅行照片的天空或水面，保留原片并导出分层作品"
+  default_prompt: "用 $travel-map-zine 为这张旅行照片制作全幅嵌入式地图，保留原始画幅和光影，交付 PNG、透明地图及分层 PSD。"
